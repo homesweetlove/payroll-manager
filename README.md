@@ -9,7 +9,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 ![Storage](https://img.shields.io/badge/Storage-localStorage-F59E0B)
 
-**Payroll Manager**(Payroll Desk, 조교급여대장)는 학원 조교·강사의 출퇴근 엑셀을 불러와 기본급, 주휴수당, 야간·공휴일 가산수당과 공제를 계산하고, 급여대장 엑셀과 임금명세서 PDF로 내보내는 브라우저 기반 **급여 관리(payroll management)** 웹앱입니다. 알바·시간제 근로자의 시급 급여 계산을 한 흐름으로 정리하는 데 맞춰져 있습니다.
+**Payroll Manager**(Payroll Desk, 조교급여대장)는 학원 조교·강사의 출퇴근 엑셀을 불러와 기본급, 주휴수당, 야간·공휴일 가산수당과 공제를 계산하고, 급여대장 엑셀과 임금명세서 PDF로 내보내는 브라우저 기반 **급여 관리(payroll management)** 웹앱입니다. 시급제 조교나 알바 급여 계산기로도 쓸 수 있게 시간 단위 근태를 기준으로 계산합니다.
 
 데이터는 서버로 전송되지 않고 사용 중인 브라우저의 `localStorage`에만 저장되며, JSON 파일로 백업·복원합니다. 법적 정확성이 인증된 급여·세무 시스템이 아닙니다.
 
@@ -113,7 +113,7 @@ For demos, use fictional employees and fabricated attendance only.
 
 | Layer | Tools |
 | --- | --- |
-| UI | React 19, React Router 7, lucide-react, Motion |
+| UI | React 19, lucide-react, Motion |
 | Language / build | TypeScript 5.8, Vite 6 |
 | Styling | Tailwind CSS 4 (`@tailwindcss/vite`) |
 | Spreadsheets | `xlsx-js-style` (attendance import, styled workbook export) |
